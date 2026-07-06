@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookApp | Reader Home</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page-loading="true" data-loading-mode="manual">
+    <main class="reader-home-shell">
+      <header class="home-header">
+        <a class="home-brand" href="index.html" aria-label="BookApp home">
+          <span aria-hidden="true">B</span>
+          <strong>BookApp</strong>
+        </a>
+        <nav class="topbar-actions" aria-label="Reader navigation">
+          <a class="text-link" href="library/browse_novels.html">Browse novels</a>
+          <a class="text-link" href="reader/preview_cover_page.html">Novel details</a>
+          <a class="text-link" href="reader/preview_content_page.html">Continue reading</a>
+          <a class="text-link" href="author/author_dashboard.html" data-author-only="true" hidden>Author</a>
+          <a class="text-link" href="author/create_novel.html" data-author-only="true" hidden>New Novel</a>
+          <a class="text-link" href="index.html?auth=signin" data-auth-link="true">Sign in</a>
+        </nav>
+      </header>
+
+      <section class="reader-home-hero" id="readerHomeHero" aria-labelledby="reader-home-title">
+        <div class="reader-home-hero-copy">
+          <span class="genre-chip" id="heroGenre">Library</span>
+          <h1 id="reader-home-title">Find your next story.</h1>
+          <p id="heroDescription">Published novels from authors will appear here.</p>
+          <div class="reader-meta" id="heroMeta"></div>
+          <div class="cover-actions">
+            <a class="primary-button link-button" id="heroReadLink" href="reader/preview_cover_page.html">View Book</a>
+            <a class="secondary-button link-button" href="library/browse_novels.html">Browse All</a>
+          </div>
+        </div>
+        <div class="book-cover reader-home-hero-cover" id="heroCover">
+          <span id="heroInitial">B</span>
+        </div>
+      </section>
+
+      <section class="reader-category-layout" id="readerCategoryLayout" aria-label="Book categories"></section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase-config.js"></script>
+    <script src="assets/js/supabase-auth.js"></script>
+    <script src="assets/js/auth-modal.js"></script>
+    <script src="assets/js/auth-nav.js"></script>
+    <script src="assets/js/bookapp-db.js"></script>
+    <script src="assets/js/page-loading.js"></script>
+    <script src="assets/js/reader-home-script.js"></script>
+  </body>
+</html>
